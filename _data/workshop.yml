@@ -477,7 +477,8 @@ schedule:
   session_summary: []
 
   # The whole programme is one table: session headings are rows, each talk is a row
-  # with its authors in `who`. sub is a subtitle on the next line.
+  # with its authors in `who`. On a session row, `who` names the session chair.
+  # sub is a subtitle on the next line.
   overview:
     - time: "14:00--14:10"
       kind: "lead"
@@ -485,6 +486,7 @@ schedule:
     - time: "14:10--15:30"
       kind: "session"
       event: "**Session I: Dependability and Privacy of AI-Enabled Systems**"
+      who: "Session chair: Hyunjae Kang"
     - time: "14:10--14:30"
       kind: "talk"
       event: "Auditing AI Vehicle Monitors across Contexts and Vehicles"
@@ -508,6 +510,7 @@ schedule:
     - time: "16:00--17:40"
       kind: "session"
       event: "**Session II: AI Model Security and Privacy**"
+      who: "Session chair: Hyunjae Kang"
     - time: "16:00--16:20"
       kind: "talk"
       event: "Beyond Privacy Bars: A Compact GAN Study of Eye-Region Recovery"
